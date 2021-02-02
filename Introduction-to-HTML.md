@@ -20,7 +20,7 @@ HTML is used to format the layout of a webpage. This will be the frame we use to
 <HEAD><TITLE>My Demo Page!</TITLE></HEAD>
 <BODY>
 <H1>My Large Heading!</H1>
-<P>My paragraph of of text!</P>
+<P>My paragraph of text!</P>
 </BODY>
 </HTML>
 ```
