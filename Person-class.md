@@ -1,5 +1,5 @@
-![HTML Logo](https://github.com/dwkuehne/HTML-Report-Generation-Demo/blob/master/HTML-Logo.png "HTML Logo") 
-# HTML Report Generation Demo
+![HTML Logo](https://github.com/dwkuehne/HTML-Report-Generation-Demo/blob/master/HTML-Logo.png "HTML Logo") | HTML Report Generation Demo
+-------------------------|-----------------
 
 ## Person Class
 This demonstration makes use of a Person class containing three properties:
