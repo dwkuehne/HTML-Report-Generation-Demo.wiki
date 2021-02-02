@@ -12,6 +12,7 @@ HTML is used to format the layout of a webpage. This will be the frame we use to
 * `<BODY>` and `</BODY>` is where the data of the page is stored.
 * `<H1>` and `</H1>` is the largest font size for headings. These can be from H1 to H6. H6 is the smallest font.
 * `<P>` and `</P>` are tags to display paragraphs of text.
+
 *Note: Tags are capitalized for readability and does not affect HTML coding at all.
 #### Example:
 ```html
