@@ -1,3 +1,4 @@
+## Table of Contents
 1. [Home](https://github.com/dwkuehne/HTML-Report-Generation-Demo/wiki)
 2. [Person Class](https://github.com/dwkuehne/HTML-Report-Generation-Demo/wiki/Person-class)
 3. [StringBuilder](https://github.com/dwkuehne/HTML-Report-Generation-Demo/wiki/Using-StringBuilder)
