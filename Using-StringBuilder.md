@@ -3,7 +3,7 @@
 -------------------------|-----------------
 
 ## The StringBuilder Class
-This program uses a StringBuilder object to collect all the lines of code produced for creating an HTML local page along with the Cascading Style Sheet for customizing the look of the HTML page. Under one object, we can pass to functions and methods to dynamically produce the desired report for the user. The StringBuilder class has many methods available to use, but this project only uses two of them:
+This program uses a StringBuilder object to collect all the lines of code produced for creating an [HTML](https://github.com/dwkuehne/HTML-Report-Generation-Demo/wiki/How-HTML-is-Used) local page along with the Cascading Style Sheet for customizing the look of the [HTML](https://github.com/dwkuehne/HTML-Report-Generation-Demo/wiki/How-HTML-is-Used) page. Under one object, we can pass to functions and methods to dynamically produce the desired report for the user. The StringBuilder class has many methods available to use, but this project only uses two of them:
 * .Append()
 * .AppendLine()
 
