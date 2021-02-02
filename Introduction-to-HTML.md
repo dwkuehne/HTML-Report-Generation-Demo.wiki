@@ -25,4 +25,4 @@ HTML is used to format the layout of a webpage. This will be the frame we use to
 </HTML>
 ```
 #### Output:
-![HTML Sample](https://github.com/dwkuehne/HTML-Report-Generation-Demo/blob/master/htmlSample.PNG)
+![HTML Sample](https://github.com/dwkuehne/HTML-Report-Generation-Demo/blob/master/htmlExample.png)
