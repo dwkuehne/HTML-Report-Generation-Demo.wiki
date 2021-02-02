@@ -1,4 +1,3 @@
-
 ![HTML Logo](https://github.com/dwkuehne/HTML-Report-Generation-Demo/blob/master/HTML-Logo.png "HTML Logo") | HTML Report Generation Demo
 -------------------------|-----------------
 
@@ -26,3 +25,38 @@ HTML is used to format the layout of a webpage. This will be the frame we use to
 ```
 #### Output:
 ![HTML Sample](https://github.com/dwkuehne/HTML-Report-Generation-Demo/blob/master/htmlExample.png)
+
+## CSS
+Cascading Style Sheets are used in conjunction with an HTML tags to format the way the HTML page will look. A "stylesheet" is the code that defines what each HTML tag will behave when being displayed. Each stylesheet can be unique to the HTML page or can be used to format all pages through an external stylesheet. For this project, an internal stylesheet is used to define the HTML tags.
+
+To use CSS, you must use the `<STYLE>` and `</STYLE>` tags between the `<HEAD>` and `</HEAD>` tags.
+#### CSS "Rules":
+```css
+BODY { background-color: black; }
+H1 { color: orange; }
+P {
+	color: white;
+	text-align: center;
+  }
+```
+#### Modified HTML:
+```html
+<HTML>
+<HEAD><TITLE>My Demo Page!</TITLE>
+<STYLE>
+BODY { background-color: black; }
+H1 { color: orange; }
+P {
+	color: white;
+	text-align: center;
+  }	
+</STYLE>
+</HEAD>
+<BODY>
+<H1>My Large Heading!</H1>
+<P>My paragraph of text!</P>
+</BODY>
+</HTML>
+```
+#### Output:
+![CSS Example](https://github.com/dwkuehne/HTML-Report-Generation-Demo/blob/master/cssExample.png)
