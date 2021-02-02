@@ -25,7 +25,7 @@ sb.AppendLine(); // Blank line
 sb.AppendLine("Hello World!");
 Console.WriteLine(sb);
 ```
-### Output:
+#### Output:
 ```
 The next string will be below this one.
 Each .AppendLine() adds a line break at the end of the string.
